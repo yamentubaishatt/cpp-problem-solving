@@ -81,3 +81,54 @@ Problem #8: Pass / Fail
 3. Read Mark
 4. If Mark >= 50 then Print "PASS", Else Print "Fail"
 5. End
+
+
+Problem #9: Sum of 3 Numbers
+----------------------------
+1. Start
+2. Ask the user to enter Number1, Number2, Number3
+3. Read Number1, Number2, Number3
+4. Calculate Sum = Number1 + Number2 + Number3
+5. Print Sum
+6. End
+
+
+Problem #10: Average of 3 Marks
+-------------------------------
+1. Start
+2. Ask the user to enter Mark1, Mark2, Mark3
+3. Read Mark1, Mark2, Mark3
+4. Calculate Average = (Mark1 + Mark2 + Mark3) / 3
+5. Print Average
+6. End
+
+
+Problem #11: Average Pass / Fail
+--------------------------------
+1. Start
+2. Ask the user to enter Mark1, Mark2, Mark3
+3. Read Mark1, Mark2, Mark3
+4. Calculate Average = (Mark1 + Mark2 + Mark3) / 3
+5. Print Average
+6. If Average >= 50 then Print "PASS", Else Print "FAIL"
+7. End
+
+
+Problem #12: Max of 2 Numbers
+-----------------------------
+1. Start
+2. Ask the user to enter Number1, Number2
+3. Read Number1, Number2
+4. If Number1 > Number2 then Print Number1, Else Print Number2
+5. End
+
+
+Problem #13: Max of 3 Numbers
+-----------------------------
+1. Start
+2. Ask the user to enter A, B, C
+3. Read A, B, C
+4. If (A >= B) AND (A >= C) then Print A
+   Else If (B >= A) AND (B >= C) then Print B
+   Else Print C
+5. End

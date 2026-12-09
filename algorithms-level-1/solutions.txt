@@ -24,3 +24,29 @@ Problem #3: Check If Number Is ODD or Even
 4. Calculate Remainder = Number mod 2
 5. If Remainder == 0 then Print "Even", Else Print "ODD"
 6. End
+
+
+Problem #4: Hire a Driver - Case 1
+----------------------------------
+1. Start
+2. Ask the user to enter Age
+3. Read Age
+4. Ask the user to enter HasDriverLicense
+5. Read HasDriverLicense
+6. If (Age > 21 AND HasDriverLicense == true) then Print "Hired", Else Print "Rejected"
+7. End
+
+
+Problem #5: Hire a Driver - Case 2 (With Recommendation)
+--------------------------------------------------------
+1. Start
+2. Ask the user to enter Age
+3. Read Age
+4. Ask the user to enter HasDriverLicense
+5. Read HasDriverLicense
+6. Ask the user to enter HasRecommendation
+7. Read HasRecommendation
+8. If (HasRecommendation == true) then Print "Hired"
+   Else If (Age > 21 AND HasDriverLicense == true) then Print "Hired"
+   Else Print "Rejected"
+9. End

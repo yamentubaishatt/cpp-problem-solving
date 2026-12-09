@@ -1,0 +1,26 @@
+ALGORITHMS & PROBLEM SOLVING - LEVEL 1
+
+Problem #1: Print Your Name on Screen
+-------------------------------------
+1. Start
+2. Print "Yamen Tubaishat"
+3. End
+
+
+Problem #2: Ask User to Enter Name and Print It
+-----------------------------------------------
+1. Start
+2. Ask the user to enter Name
+3. Read Name
+4. Print Name
+5. End
+
+
+Problem #3: Check If Number Is ODD or Even
+------------------------------------------
+1. Start
+2. Ask the user to enter Number
+3. Read Number
+4. Calculate Remainder = Number mod 2
+5. If Remainder == 0 then Print "Even", Else Print "ODD"
+6. End

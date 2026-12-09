@@ -50,3 +50,34 @@ Problem #5: Hire a Driver - Case 2 (With Recommendation)
    Else If (Age > 21 AND HasDriverLicense == true) then Print "Hired"
    Else Print "Rejected"
 9. End
+
+
+Problem #6: Full Name
+---------------------
+1. Start
+2. Ask the user to enter FirstName
+3. Read FirstName
+4. Ask the user to enter LastName
+5. Read LastName
+6. Set FullName = FirstName + " " + LastName
+7. Print FullName
+8. End
+
+
+Problem #7: Half Number
+-----------------------
+1. Start
+2. Ask the user to enter Number
+3. Read Number
+4. Calculate HalfNumber = Number / 2
+5. Print "Half of the " + Number + " is " + HalfNumber
+6. End
+
+
+Problem #8: Pass / Fail
+-----------------------
+1. Start
+2. Ask the user to enter Mark
+3. Read Mark
+4. If Mark >= 50 then Print "PASS", Else Print "Fail"
+5. End

@@ -243,3 +243,12 @@ Problem #23: Circle Area Circle Described Around an Arbitrary Triangle
 7. Calculate Area = PI * (T * T)
 8. Print Area
 9. End
+
+
+Problem #24: Validate Age Between 18 and 45
+-----------------------------------------------------------------------
+1. Start
+2. Ask the user to enter Age
+3. Read Age
+4. If Age >= 18 AND Age <= 45 then Print "Valid Age", Else Print "Invalid Age"
+5. End

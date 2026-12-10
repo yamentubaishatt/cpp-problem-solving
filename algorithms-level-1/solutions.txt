@@ -231,3 +231,15 @@ Problem #22: Circle Area Inscribed in an Isosceles Triangle
 6. Print Area
 7. End
 
+
+Problem #23: Circle Area Circle Described Around an Arbitrary Triangle
+-----------------------------------------------------------------------
+1. Start
+2. Ask the user to enter A, B, C
+3. Read A, B, C
+4. Set PI = 3.14159265
+5. Calculate P = (A + B + C) / 2
+6. Calculate T = (A * B * C) / (4 * sqrt(P * (P - A) * (P - B) * (P - C)))
+7. Calculate Area = PI * (T * T)
+8. Print Area
+9. End

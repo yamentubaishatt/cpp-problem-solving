@@ -252,3 +252,12 @@ Problem #24: Validate Age Between 18 and 45
 3. Read Age
 4. If Age >= 18 AND Age <= 45 then Print "Valid Age", Else Print "Invalid Age"
 5. End
+
+
+Problem #25: Read Until Age Between 18 and 45
+-----------------------------------------------------------------------
+1. Start
+2. Ask the user to enter Age
+3. Read Age
+4. If Age >= 18 AND Age <= 45 then Print "Valid Age", Else Print "Invalid Age" and Go to Step 2
+5. End

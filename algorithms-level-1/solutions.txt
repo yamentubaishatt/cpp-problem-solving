@@ -132,3 +132,16 @@ Problem #13: Max of 3 Numbers
    Else If (B >= A) AND (B >= C) then Print B
    Else Print C
 5. End
+
+
+Problem #14: Swap Numbers
+-------------------------
+1. Start
+2. Ask the user to enter Number1, Number2
+3. Read Number1, Number2
+4. Print Number1, Number2
+5. Set Temp = Number1
+6. Set Number1 = Number2
+7. Set Number2 = Temp
+8. Print Number1, Number2
+9. End

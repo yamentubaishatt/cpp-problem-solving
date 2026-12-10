@@ -210,3 +210,24 @@ Problem #20: Circle Area Inscribed in a Square
 7. End
 
 
+Problem #21: Circle Area Along the Circumference
+-------------------------------------------------
+1. Start
+2. Ask the user to enter L
+3. Read L
+4. Set PI = 3.14159265
+5. Calculate Area = (L * L) / (4 * PI)
+6. Print Area
+7. End
+
+
+Problem #22: Circle Area Inscribed in an Isosceles Triangle
+----------------------------------------------------------
+1. Start
+2. Ask the user to enter A, B
+3. Read A, B
+4. Set PI = 3.14159265
+5. Calculate Area = PI * ((B * B) / 4) * ((2 * A - B) / (2 * A + B))
+6. Print Area
+7. End
+

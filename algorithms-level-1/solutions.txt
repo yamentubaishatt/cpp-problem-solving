@@ -145,3 +145,68 @@ Problem #14: Swap Numbers
 7. Set Number2 = Temp
 8. Print Number1, Number2
 9. End
+
+
+Problem #15: Rectangle Area
+---------------------------
+1. Start
+2. Ask the user to enter A, B
+3. Read A, B
+4. Calculate Area = A * B
+5. Print Area
+6. End
+
+
+Problem #16: Rectangle Area Through Diagonal and Side
+------------------------------------------------------
+1. Start
+2. Ask the user to enter A, D
+3. Read A, D
+4. Calculate Area = A * sqrt((D * D) - (A * A))
+5. Print Area
+6. End
+
+
+Problem #17: Triangle Area
+--------------------------
+1. Start
+2. Ask the user to enter A, H
+3. Read A, H
+4. Calculate Area = (A / 2) * H
+5. Print Area
+6. End
+
+
+Problem #18: Circle Area
+------------------------
+1. Start
+2. Ask the user to enter R
+3. Read R
+4. Set PI = 3.14159265
+5. Calculate Area = PI * (R * R)
+6. Print Area
+7. End
+
+
+Problem #19: Circle Area Through Diameter
+-----------------------------------------
+1. Start
+2. Ask the user to enter D
+3. Read D
+4. Set PI = 3.14159265
+5. Calculate Area = (PI * (D * D)) / 4
+6. Print Area
+7. End
+
+
+Problem #20: Circle Area Inscribed in a Square
+----------------------------------------------
+1. Start
+2. Ask the user to enter A
+3. Read A
+4. Set PI = 3.14159265
+5. Calculate Area = (PI * (A * A)) / 4
+6. Print Area
+7. End
+
+

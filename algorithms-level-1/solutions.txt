@@ -261,3 +261,24 @@ Problem #25: Read Until Age Between 18 and 45
 3. Read Age
 4. If Age >= 18 AND Age <= 45 then Print "Valid Age", Else Print "Invalid Age" and Go to Step 2
 5. End
+
+
+
+--------------------------------------------------
+Problem #26: Print Numbers from 1 to N
+1. Start
+2. Read N
+3. Counter = 0
+4. Counter = Counter + 1
+5. Print Counter
+6. If Counter = N then go to Step 7, else go to Step 4
+7. End
+--------------------------------------------------
+Problem #27: Print Numbers from N to 1
+1. Start
+2. Read N
+3. Counter = N + 1
+4. Counter = Counter - 1
+5. Print Counter
+6. If Counter = 1 then go to Step 7, else go to Step 4
+7. End
